@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="KEMS Mirrors (Kinetic Energy Management System) is developing a mirror-based recording prototype for speech practice, video creation, dance rehearsal, and skill demonstrations.">
-  <title>KEMS | Record Reflect</title>
+  <meta name="description" content="Join the KEMS founding team. We’re looking for co-founders with consumer hardware, manufacturing, fundraising, sales, marketing, or operations experience.">
+  <title>KEMS Mirrors | Consumer Hardware Co-Founder Opportunity</title>
   <link rel="canonical" href="https://getkems.com/">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KEMS Mirrors">
-  <meta property="og:title" content="KEMS | Record Reflect">
-  <meta property="og:description" content="KEMS Mirrors (Kinetic Energy Management System) is developing a mirror-based recording prototype for speech practice, video creation, dance rehearsal, and skill demonstrations.">
+  <meta property="og:title" content="KEMS Mirrors | Consumer Hardware Co-Founder Opportunity">
+  <meta property="og:description" content="Join the KEMS founding team. We’re looking for co-founders with consumer hardware, manufacturing, fundraising, sales, marketing, or operations experience.">
   <meta property="og:url" content="https://getkems.com/">
   <meta property="og:image" content="https://getkems.com/kems-logo2.png">
   <meta property="og:image:alt" content="KEMS Mirrors logo">
@@ -30,7 +30,7 @@
     {
       "@type": "WebSite",
       "@id": "https://getkems.com/#website",
-      "name": "KEMS",
+      "name": "KEMS Mirrors",
       "alternateName": [
         "GetKEMS",
         "Kinetic Energy Management System"
@@ -119,6 +119,12 @@
       margin: 0;
     }
 
+    .introduction { box-sizing: border-box; width: calc(100% - 16px); max-width: 720px; padding: clamp(18px, 4vw, 42px); }
+    .introduction h1 { margin: 0; font-size: clamp(30px, 6vw, 54px); line-height: 1.08; }
+    .introduction p { max-width: 54ch; margin-top: 14px; }
+    .introduction .updates-button { margin-top: 20px; box-sizing: border-box; }
+    #waitlist-form { scroll-margin-top: 72px; }
+
     .updates-callout {
       margin-top: 22px;
       padding: 16px 18px;
@@ -133,6 +139,7 @@
     body.dark .updates-callout { border-color: #333; }
     .updates-kicker { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; opacity: .68; }
     .updates-title { margin-top: 4px; font-size: 16px; font-weight: 700; }
+    .updates-summary { margin-top: 4px; font-size: 13px; line-height: 1.4; }
     .updates-button {
       display: inline-flex;
       align-items: center;
@@ -225,26 +232,32 @@
       --card: #0B0B0B;
       --text: #e6eef6;
     }
+
   </style>
 </head>
 
 <body>
   <header class="site-header">
-    <img class="header-logo" src="logo-official.png" alt="KEMS Mirrors" width="44" height="43">
+    <img class="header-logo" src="logo(alt).png" alt="KEMS Mirrors" width="44" height="43">
     <a href="account.html" class="account-link">Account</a>
   </header>
 
   <main>
-    <section class="container introduction" id="about" aria-label="About KEMS Mirrors">
-      <p><strong>KEMS</strong> (Kinetic Energy Management System) helps you capture everyday experiences, revisit meaningful moments, and turn them into something worth keeping or sharing. We’re building a more personal way to record, reflect, and create.</p>
+    <section class="container introduction" id="about" aria-labelledby="intro-title">
+      <h1 id="intro-title">KEMS is building its founding team</h1>
+      <p>KEMS is seeking one business co-founder or a small founding team to help bring a consumer hardware venture to market.</p>
+      <p>Relevant experience includes taking a physical product into production, raising early-stage funding, growing sales, or leading operations.</p>
+      <a class="updates-button" href="updates.html#founding-team-update">Explore the founding roles</a>
     </section>
+
 
     <section class="container updates-callout" aria-label="Latest KEMS Mirrors update">
       <div>
-        <p class="updates-kicker">Latest update · November 25</p>
-        <p class="updates-title">KEMS Mirrors is looking for a cofounder.</p>
+        <p class="updates-kicker">Latest update · December 10</p>
+        <p class="updates-title">Building the KEMS founding team</p>
+        <p class="updates-summary">KEMS is open to one co-founder or a small team with complementary skills.</p>
       </div>
-      <a class="updates-button" href="updates.html#cofounder-opportunity">Read the update</a>
+      <a class="updates-button" href="updates.html#founding-team-update">Read the update</a>
     </section>
 
     <section class="signup" id="early-access" aria-label="Early access signup">
@@ -263,7 +276,7 @@
 
   <div class="footer">
     <img src="kems-logo2.png" alt="KEMS Mirrors logo" id="footer-logo-toggle">
-    <nav aria-label="Footer"><a href="updates.html">Updates</a><span class="footer-separator" aria-hidden="true">|</span><a href="mailto:hello@getkems.com">Contact</a></nav>
+    <nav aria-label="Footer"><a href="#waitlist-form">Get early access updates</a><span class="footer-separator" aria-hidden="true">|</span><a href="updates.html">Updates</a><span class="footer-separator" aria-hidden="true">|</span><a href="mailto:hello@getkems.com">Contact</a></nav>
     <p class="copyright">Copyright © <span id="copyright-year">2026</span> KEMS Mirrors. All rights reserved.</p>
   </div>
 
