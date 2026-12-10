@@ -119,7 +119,19 @@
       margin: 0;
     }
 
-    .introduction { box-sizing: border-box; width: calc(100% - 16px); max-width: 720px; padding: clamp(18px, 4vw, 42px); }
+    .introduction,
+    .updates-callout {
+      box-sizing: border-box;
+      --main-card-width: min(720px, calc(100% - 16px));
+      width: var(--main-card-width);
+      max-width: 720px;
+    }
+    .introduction { padding: clamp(18px, 4vw, 42px); }
+    .updates-callout {
+      --update-inset: clamp(8px, 2vw, 16px);
+      width: calc(var(--main-card-width) - 2 * var(--update-inset));
+      margin-inline: auto;
+    }
     .introduction h1 { margin: 0; font-size: clamp(30px, 6vw, 54px); line-height: 1.08; }
     .introduction p { max-width: 54ch; margin-top: 14px; }
     .introduction .updates-button { margin-top: 20px; box-sizing: border-box; }
