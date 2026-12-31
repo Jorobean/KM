@@ -83,12 +83,71 @@ body{padding-top:var(--header-height)}
 html,body{background-color:var(--navy)}
 body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 main{background-color:var(--paper);flex:1 0 auto}
-.post-alias{display:block;height:0}</style><meta name="theme-color" content="#10184c">  <link rel="icon" href="/favicon.ico" sizes="any">
+.post-alias{display:block;height:0}
+.wrapped-update{background:#fffdf8;overflow:hidden;padding:0;border-color:#ded9d1}
+.wrapped-hero{background:#075367;color:#faead0;padding:clamp(25px,6vw,48px);position:relative;overflow:hidden}
+.wrapped-hero:after{content:"";position:absolute;width:310px;height:310px;border:18px solid #f44b23;border-radius:50%;right:-170px;top:-145px;pointer-events:none;opacity:.92}
+.wrapped-hero .kicker,.wrapped-hero time{color:#faead0}
+.wrapped-hero h2{font-size:clamp(2.75rem,7vw,5.3rem);line-height:.95;letter-spacing:-.07em;max-width:540px}
+.wrapped-hero p{font-size:clamp(1rem,2vw,1.18rem);max-width:43ch}
+.wrapped-reveal{display:block;width:100%;height:auto;border-radius:17px;margin-top:1.6rem}
+.wrapped-content{padding:clamp(24px,5.2vw,46px)}
+.wrapped-content .kicker{color:var(--blue)}
+.wrapped-timeline{list-style:none!important;padding:0!important;margin:26px 0 38px!important}
+.wrapped-timeline li{position:relative;padding:0 0 27px 30px;border-left:2px solid #d8dff9;margin:0!important}
+.wrapped-timeline li:last-child{padding-bottom:0}
+.wrapped-timeline li:before{content:"";display:block;width:12px;height:12px;background:#f44b23;border-radius:50%;position:absolute;left:-7px;top:7px}
+.wrapped-timeline .timeline-date{font-size:.83rem;color:var(--blue);font-weight:700;letter-spacing:.025em}
+.wrapped-timeline h3{font-size:1.28rem;margin:5px 0 8px;letter-spacing:-.025em}
+.wrapped-timeline p{margin:0 0 6px}
+.wrapped-gallery{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,47%);overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:3px 3px 16px;scrollbar-color:#1834ad #e9edfc}
+.wrapped-gallery figure{scroll-snap-align:start;margin:0;min-width:0}
+.wrapped-gallery img{width:100%;height:auto;display:block;aspect-ratio:4/5;border-radius:11px}
+.wrapped-gallery figcaption{font-size:.8rem;color:var(--ink);margin-top:7px}
+.wrapped-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:5px 0 15px}
+.wrapped-controls button{background:var(--navy);color:#fff;border:0;border-radius:50%;width:42px;height:42px;font-weight:700;cursor:pointer}
+.wrapped-controls button:disabled{opacity:.35;cursor:default}
+.wrapped-controlgroup{display:flex;gap:7px}
+.wrapped-status{font-size:.85rem;color:#344373}
+@media(max-width:560px){.wrapped-gallery{grid-auto-columns:87%}.wrapped-hero:after{right:-215px;top:-190px}}
+</style><meta name="theme-color" content="#10184c">  <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/kems-tab-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/kems-tab-touch-180.png" sizes="180x180">
 </head><body id="top"><a class="skip" href="#main">Skip to content</a><header class="top"><div class="shell"><a href="/" aria-label="KEMS home"><img class="logo" src="kems-brand-kems-2b-public.png" alt="KEMS"></a><nav class="nav" aria-label="Main"><a href="account.html">Account</a></nav></div></header>
 <main id="main">
 <div class="shell"><div class="posts"><h1 class="updates-title" id="updates-title">Updates</h1><a class="post-home" href="/">← Home</a>
+
+<article class="post wrapped-update" id="wrapped-2026" aria-labelledby="wrapped-title">
+  <header class="wrapped-hero">
+    <p class="kicker">YEAR IN REVIEW · <time datetime="2026-12-31">DECEMBER 31, 2026</time></p>
+    <h2 id="wrapped-title">2026.<br>A year in the making.</h2>
+    <p>Three products. One idea. Something new is taking shape.</p>
+    <img class="wrapped-reveal" src="kems-wrapped-2026-teaser.webp" alt="Three soft, illuminated silhouettes concealed behind frosted glass. Product designs remain under wraps." width="1672" height="941">
+  </header>
+  <div class="wrapped-content">
+    <p class="kicker">THE KEMS JOURNEY</p>
+    <ol class="wrapped-timeline" aria-label="2026 timeline">
+      <li><time class="timeline-date" datetime="2026-11-09">NOVEMBER 9, 2026</time><h3>An invitation to follow along</h3><p>The early-access waitlist opened for people who want to follow the journey.</p><a href="#nov-09">Read the update</a></li>
+      <li><time class="timeline-date" datetime="2026-12-18">DECEMBER 18, 2026</time><h3>KEMS in the news</h3><p>The Cascadian published a story about KEMS seeking founding partners.</p><a href="#press-cascadian">View the news item</a></li>
+      <li><time class="timeline-date" datetime="2026-12-31">DECEMBER 31, 2026</time><h3>Three products. One idea.</h3><p>A year of design development, a companion app in development, and a sound identity of our own. The designs are staying under wraps for now.</p><p>Explore the year-end cards below.</p></li>
+      <li><span class="timeline-date">LOOKING AHEAD · 2027</span><h3>Make it real.</h3><p>The next chapter is being built. Thank you for following along.</p><a href="/#waitlist-form">Join the early-access waitlist</a></li>
+    </ol>
+    <div class="wrapped-controls"><p class="kicker" style="margin:0">2026 WRAPPED</p><div class="wrapped-controlgroup"><button class="wrapped-prev" aria-label="Previous card">←</button><button class="wrapped-next" aria-label="Next card">→</button></div></div>
+    <div class="wrapped-gallery" tabindex="0" aria-label="Six year-end cards, scroll to browse">
+
+<figure><img loading="lazy" src="kems-wrapped-2026-01.png" width="1080" height="1350" alt="KEMS 2026 Wrapped. Three products, one idea. Core, Frame and Pill concealed behind frosted glass."><figcaption>01 · KEMS 2026 Wrapped</figcaption></figure>
+<figure><img loading="lazy" src="kems-wrapped-2026-02.png" width="1080" height="1350" alt="The shape of progress: Core V101, Frame V72 and Pill V31. Every revision brought the idea closer to life."><figcaption>02 · Design evolution</figcaption></figure>
+
+<figure><img loading="lazy" src="kems-wrapped-2026-03.png" width="1080" height="1350" alt="More than a mirror: companion app build 58 and 11 original sound cues."><figcaption>03 · The experience</figcaption></figure>
+<figure><img loading="lazy" src="kems-wrapped-2026-04.png" width="1080" height="1350" alt="No detail too small: refined silhouettes, a signature glow, and a distinct sound identity."><figcaption>04 · The details</figcaption></figure>
+<figure><img loading="lazy" src="kems-wrapped-2026-05.png" width="1080" height="1350" alt="November 9 waitlist update and December 18 KEMS story in Cascadian. Thank you for following along."><figcaption>05 · Milestones</figcaption></figure>
+<figure><img loading="lazy" src="kems-wrapped-2026-06.png" width="1080" height="1350" alt="2027: Make it real. The next chapter is being built. Follow the journey at getkems.com."><figcaption>06 · The next chapter</figcaption></figure>
+
+    </div>
+    <p class="wrapped-status" aria-live="polite">Scroll or use the arrows to explore all six cards.</p>
+  </div>
+</article>
+
 <article class="post" id="press-cascadian" aria-labelledby="press-title"><time datetime="2026-12-18">December 18, 2026</time><h2 id="press-title">In the news</h2><p><a href="https://thecascadian.com/tacoma-startup-kems-seeks-founding-partners/" target="_blank" rel="noopener noreferrer">The Cascadian — Tacoma startup KEMS seeks founding partners ↗</a></p></article>
 <article class="post" aria-labelledby="previous-update-title" id="nov-09"><time datetime="2026-11-09">November 9, 2026</time>
 <h2 id="previous-update-title">KEMS opens its early-access waitlist</h2>
@@ -118,4 +177,17 @@ main{background-color:var(--paper);flex:1 0 auto}
    last = now;
  }, {passive: true});
 })();
-</script><script>document.getElementById("copyright-year").textContent = new Date().getFullYear() + " ";</script></body></html>
+</script><script>document.getElementById("copyright-year").textContent = new Date().getFullYear() + " ";</script>
+<script>
+(() => {
+ const wrap = document.getElementById('wrapped-2026');
+ const gallery = wrap.querySelector('.wrapped-gallery'), prev = wrap.querySelector('.wrapped-prev'), next = wrap.querySelector('.wrapped-next'), status = wrap.querySelector('.wrapped-status');
+ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+ const slides = Array.from(gallery.querySelectorAll('figure'));
+ const step = () => slides[1].offsetLeft - slides[0].offsetLeft;
+ function update(){const leading = Math.round(gallery.scrollLeft / step()) + 1; prev.disabled = gallery.scrollLeft < 3; next.disabled = gallery.scrollLeft + gallery.clientWidth >= gallery.scrollWidth - 3; status.textContent = 'Card '+leading+' of '+slides.length+' · '+slides[leading-1].querySelector('figcaption').textContent.split(' · ')[1];}
+ const move = (d) => gallery.scrollBy({left:d*step(),behavior:reduced.matches?'instant':'smooth'});
+ prev.addEventListener('click',()=>move(-1)); next.addEventListener('click',()=>move(1)); gallery.addEventListener('scroll',update,{passive:true}); addEventListener('resize',update); update();
+})();
+</script>
+</body></html>

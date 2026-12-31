@@ -105,7 +105,16 @@ body{padding-top:var(--header-height)}
 html,body{background-color:var(--navy)}
 body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 main{background-color:var(--paper);flex:1 0 auto}
-.signup-trap{position:absolute;left:-9999px}#waitlist-form{scroll-margin-top:12px}button:disabled{opacity:.7;cursor:wait}</style>
+.signup-trap{position:absolute;left:-9999px}#waitlist-form{scroll-margin-top:12px}button:disabled{opacity:.7;cursor:wait}
+/* Year-end homepage teaser: first in the update / waitlist stack. */
+.below{display:flex;flex-direction:column;align-items:stretch;gap:24px}
+.wrapped-home-card{max-width:none;margin:0;padding:clamp(22px,4vw,34px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:28px}
+.wrapped-home-card img{display:block;width:100%;height:auto;border-radius:14px;margin:0}
+.wrapped-home-card .wrapped-home-copy h2{font-size:clamp(1.45rem,3.3vw,2.3rem);margin-bottom:12px}
+.below .wait{width:100%}
+.below .wait form{max-width:600px}
+@media(max-width:720px){.hero .shell{padding-top:34px}.below{gap:20px}.wrapped-home-card{grid-template-columns:minmax(0,1fr);gap:18px;padding:23px;margin:0}}
+</style>
 <meta name="theme-color" content="#10184c">  <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/kems-tab-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/kems-tab-touch-180.png" sizes="180x180">
@@ -118,6 +127,7 @@ main{background-color:var(--paper);flex:1 0 auto}
 <div class="shell">
 <section class="intro" aria-label="About KEMS"><p class="kicker">ABOUT KEMS</p><p><strong>KEMS</strong> (Kinetic Energy Management System) helps you capture everyday experiences, revisit meaningful moments, and turn them into something worth keeping or sharing. We’re building a more personal way to record, reflect, and create.</p></section>
 <div class="below">
+<aside class="update wrapped-home-card" id="updates"><div class="wrapped-home-copy"><p class="kicker">LATEST UPDATE · <time datetime="2026-12-31">DECEMBER 31</time></p><h2>KEMS 2026 Wrapped</h2><p>Three products. One idea. A year in the making.</p><a href="updates.html#wrapped-2026">Explore the year in review <span aria-hidden="true">→</span></a></div><img src="kems-wrapped-2026-teaser.webp" alt="Three products concealed behind frosted glass" width="1672" height="941" loading="lazy"></aside>
 <section class="wait" id="early-access" aria-labelledby="early"><p class="kicker">EARLY ACCESS</p><h2 id="early">Get news from KEMS.</h2><p>Sign up for early-access news. You can unsubscribe anytime.</p>
 <form id="waitlist-form" method="post" action="https://qnrdrtlsitedelrzkdvd.supabase.co/functions/v1/kems-waitlist">
         <label for="waitlist-email">Email address</label>
@@ -130,10 +140,10 @@ main{background-color:var(--paper);flex:1 0 auto}
         <p id="signup-status" class="status" role="status" aria-live="polite"></p>
       </form>
 </section>
-<aside class="update" id="updates"><p class="kicker">LATEST UPDATE · <time datetime="2026-12-10">DECEMBER 10</time></p><h2>Building the KEMS founding team</h2><p>KEMS is open to one co-founder or a small team with complementary skills.</p><a href="updates.html">Read the update</a></aside>
+
 </div></div>
 </main>
-<footer><div class="shell footer-row"><p>© <span id="copyright-year"></span>KEMS</p><nav class="footer-links" aria-label="Footer"><a href="#early-access">Early access</a><a href="updates.html">Updates</a><a href="mailto:hello@getkems.com">Contact</a></nav><a class="footer-brand" href="#top" aria-label="KEMS home"><img class="footer-wordmark" src="kems-brand-kems-wordmark-wide.png" alt="KEMS" width="3548" height="856"></a></div></footer>
+<footer><div class="shell footer-row"><p>© <span id="copyright-year"></span>KEMS</p><nav class="footer-links" aria-label="Footer"><a href="https://www.instagram.com/getkems/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="updates.html">Updates</a><a href="mailto:hello@getkems.com">Contact</a></nav><a class="footer-brand" href="#top" aria-label="KEMS home"><img class="footer-wordmark" src="kems-brand-kems-wordmark-wide.png" alt="KEMS" width="3548" height="856"></a></div></footer>
 <script>
     document.getElementById('waitlist-form').addEventListener('submit', async function(event) {
       event.preventDefault();
